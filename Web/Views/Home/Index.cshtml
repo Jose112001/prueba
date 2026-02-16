@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+@section scripts {
+    <script src="~/Scripts/Script.js"></script>
+    <script type='text/javascript'>
+        var F_GuardarUsuario = "@Url.Action("Ins_Usuarios", "Home")";
+var F_ConsultarUsuario = "@Url.Action("Con_Usuario", "Home")";
+var F_EliminarUsuario = "@Url.Action("Del_Usuario", "Home")";
+
+
+    </script>
+}
+
+@section styles {
+    <style>
+        .css_gen_buttom {
+            border-radius: 5px;
+            margin: 1rem;
+            outline: none;
+        }
+    </style>
+}
+
+
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="form-group has-float-label">
+            <label for="inputcc" class="Labels">Numero de documento:</label>
+            <input class="form-control" id="inputcc" type="number" value="" />
+        </div>
+    </div>
+    <div class="col-md-8">
+        <div class="form-group has-float-label">
+            <label for="inputNombre" class="Labels">Nombre completo:</label>
+            <input class="form-control" id="inputNombre" type="text" value="" />
+        </div>
+    </div>
+</div>
+<div class="row mt-5">
+    <button class="col-md-3 btn-primary css_gen_buttom" onclick="FnGuardar()">Crear</button>
+    <button class="col-md-3 btn-info css_gen_buttom" onclick="FnConsultar()">Consultar</button>
+    <button class="col-md-3 btn-danger css_gen_buttom" onclick="FnEliminar()">Eliminar</button>
+
+</div>
